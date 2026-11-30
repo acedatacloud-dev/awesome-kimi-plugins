@@ -50,7 +50,7 @@
       "id": "ace-music-by-ace",
       "displayName": "ACE Music by Ace Data Cloud",
       "description": "Generate metered songs and lyrics with an Ace Data Cloud API key and retrieve results by task ID.",
-      "source": "https://github.com/AceDataCloud/ACEMusicKimiCode/tree/ce03881f6560beac65f6678534245d46923f20fd",
+      "source": "https://github.com/AceDataCloud/ACEMusicKimiCode/tree/f736e3bd6ee0d8f3117324e3958f97126e9cba52",
       "clients": [
         "cli"
       ],
